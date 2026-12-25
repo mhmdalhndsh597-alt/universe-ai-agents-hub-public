@@ -1,0 +1,11 @@
+{
+  "agent_id": "content-drafter",
+  "developer_id": "universe-platform",
+  "name": "Content Drafter",
+  "description": "Creates and revises text drafts from user-provided instructions.",
+  "category": "content",
+  "developer_share_percent": 80,
+  "platform_share_percent": 20,
+  "status": "pending_review",
+  "version": "1.0.0"
+}

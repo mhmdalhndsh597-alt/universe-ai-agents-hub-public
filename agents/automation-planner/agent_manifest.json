@@ -1,0 +1,11 @@
+{
+  "agent_id": "automation-planner",
+  "developer_id": "universe-platform",
+  "name": "Automation Planner",
+  "description": "Drafts bounded workflow plans for human review; it does not trigger actions.",
+  "category": "automation",
+  "developer_share_percent": 80,
+  "platform_share_percent": 20,
+  "status": "pending_review",
+  "version": "1.0.0"
+}

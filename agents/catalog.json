@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "agents": [
+    {
+      "id": "programming-helper",
+      "name": "Programming Helper",
+      "category": "programming",
+      "description": "Drafts code explanations and programming guidance from a user prompt.",
+      "allowed_providers": ["demo", "auto", "openai", "gemini", "anthropic", "ollama"],
+      "allowed_tools": ["execute_python"]
+    },
+    {
+      "id": "research-scout",
+      "name": "Research Scout",
+      "category": "research",
+      "description": "Helps structure research questions and summarize supplied context.",
+      "allowed_providers": ["demo", "auto", "openai", "gemini", "anthropic", "ollama"],
+      "allowed_tools": ["search_web"]
+    },
+    {
+      "id": "automation-planner",
+      "name": "Automation Planner",
+      "category": "automation",
+      "description": "Drafts bounded workflow plans for human review; it does not trigger actions.",
+      "allowed_providers": ["demo", "auto", "openai", "gemini", "anthropic", "ollama"],
+      "allowed_tools": []
+    },
+    {
+      "id": "content-drafter",
+      "name": "Content Drafter",
+      "category": "content",
+      "description": "Creates and revises text drafts from user-provided instructions.",
+      "allowed_providers": ["demo", "auto", "openai", "gemini", "anthropic", "ollama"],
+      "allowed_tools": []
+    },
+    {
+      "id": "multi-agent-coordinator",
+      "name": "Multi-agent Coordinator",
+      "category": "multi-agent",
+      "description": "Produces a proposed task breakdown for human review without delegating work.",
+      "allowed_providers": ["demo", "auto", "openai", "gemini", "anthropic", "ollama"],
+      "allowed_tools": []
+    }
+  ]
+}

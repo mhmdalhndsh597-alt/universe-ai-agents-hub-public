@@ -1,0 +1,11 @@
+{
+  "agent_id": "file-analyzer",
+  "developer_id": "universe-platform",
+  "name": "File Analyzer",
+  "description": "Extracts bounded text and PDF content from user-uploaded files in memory.",
+  "category": "programming",
+  "developer_share_percent": 80,
+  "platform_share_percent": 20,
+  "status": "pending_review",
+  "version": "1.0.0"
+}
