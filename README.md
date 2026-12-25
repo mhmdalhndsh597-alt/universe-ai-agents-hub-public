@@ -87,6 +87,10 @@ python scripts/check_public_safety.py
 
 اقرأ [سياسة الأمان](SECURITY.md) و[نموذج التهديد](docs/security-model.md). لا تحفظ الأسرار في أي مستودع، حتى لو كان خاصًا؛ استخدم Secrets أو مدير أسرار مناسبًا للنشر.
 
+### مزامنة النسخة العامة والخاصة
+
+تراجع النسخة الخاصة تحديثات `main` في المستودع العام كل 30 دقيقة. تُختبر الفروقات أولًا، ثم يُفتح Pull Request إلى النسخة الخاصة ويُدمج آليًا فقط بعد نجاح الفحوص؛ ملفات GitHub Actions الخاصة لا تُستبدل من النسخة العامة. لا تُزامن أسرار أو قيم إعدادات خاصة.
+
 ---
 
 ## English
@@ -153,6 +157,10 @@ GitHub Actions runs code-quality, test, registry, and public-safety checks befor
 ### Contributing
 
 Contributions to code, documentation, and tests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), then open an Issue or Pull Request with a clear scope and test results. Agent changes require review. Never put credentials or secrets in Issues or Pull Requests.
+
+### Public/private sync
+
+The private repository checks the public repository's `main` branch every 30 minutes. It tests each delta, opens a Pull Request into the private repository, and merges only after the candidate checks and trusted private CI pass. Private GitHub workflow definitions are preserved, and secrets or private configuration values are never mirrored.
 
 ### Security
 
